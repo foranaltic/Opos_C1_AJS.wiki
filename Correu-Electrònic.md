@@ -1,4 +1,4 @@
-# 1. Correu electrònic: Definició i principis de funcionament d'un servei de correu electrònic, protocols de comunicació, principis de seguretat, administració de servidors MSExchange i clients MSOutlook.
+### 1. Correu electrònic: Definició i principis de funcionament d'un servei de correu electrònic, protocols de comunicació, principis de seguretat, administració de servidors MSExchange i clients MSOutlook.
 
 El correu electrònic és un servei informàtic que permet la transmissió i recepció de missatges entre usuaris d’una o diferents xarxes, esmerçant les passareles corresponents.  Aquests missatges són en mode bàsic de tipus text, però tot sovint, compten amb la possibilitat d’adjuntar-hi arxius, sempre que compleixin amb els requisits establerts en la plataforma esmerçada. 
 
