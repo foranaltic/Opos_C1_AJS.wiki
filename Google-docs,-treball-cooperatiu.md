@@ -11,10 +11,10 @@ El fet d’utilitzar aquestes eines en un entorn cooperatiu, GSuite, ofereix la 
 
 Tota la gestió de l’entorn, pivota en els controls d’accés basats en comptes d’usuari, tant sigui en el cas dels gratuïts sota comptes de gmail, com en empresarials, sota el compte de Domini corresponent. Cada usuari disposa d’un espai, que segons el pla de llicenciament pot arribar a ser il·limitat, de disc al núvol, on generar i gestionar els documents. Aquest repositori al núvol, anomenat google drive, és on s’organitza la informació, que gaudeix d’una potent eina de cerca que facilita la indexació dels continguts. 
 
-Entrant en l’operativa de la gestió de la informació aquesta es pot aplicar a:
-
-* Enllaç ó carpeta, s’apliquen els permisos (lectura o edició/addicció) sobre l’enllaç: publicant l’accés universalment, restringit a qui que disposi de l’enllaç o bé discrecionalment a usuaris validats. 
-* Documents concrets, aquests s’heretaran als documents/carpetes que en depenguin, sent possible establir en  fitxers determinats un nou control d’accés (edició, comentari o visualització)
+Entrant en l’operativa sobre la compartició de la informació aquesta sempre deriva en l'obtenció d'un enllaç, amb permisos inherents. Aquests permisos es poden assignar en tres vessants: visualització, comentari o edició i s'aplicaran sobre documents o carpetes. En aquest darrer cas, s'hereten els permisos al contingut, malgrat poder-se establir una nova assignació de privilegis discrecionalment, si així es de menester. Per últim cal indicar que hi ha dues vies per a assignar permisos, amb unes especificitats inicials:
+* Compartició, acció restrictiva ja que l'objectiu és assignar permisos a col·laboradors determinats.
+* Obtenció d'un enllaç, on s'obté en primera instància un link d'accés universal.  
+Malgrat això cal indicar que es pot arribar a restringir o ampliar l'accés al mateix nivell per ambdues vies.
 
 Cal indicar que tota aquesta operativa es realitza en línia, si bé existeixen possibilitats de sincronització per a poder treballar en local i disposar d’un repositori en local, la gestió general es desenvolupa al núvol. Per tant, cal indicar que és necessària una connectivitat estable i garantida que permeti en tot moment l’accés als recursos. Google per la seva part, ofereix un entorn securitzat sota una infraestructura robusta i replicada que garanteix protecció tant a nivell físic com lògic de l’entorn.
 
