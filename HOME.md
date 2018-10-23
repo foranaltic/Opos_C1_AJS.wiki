@@ -8,7 +8,7 @@ comunicació, principis de seguretat, administració de servidors MSExchange i c
 
 [2. Treball cooperatiu: Implementació i gestió de serveis Google docs. ](https://github.com/foranaltic/Opos_C1_AJS/wiki/Google-docs,-treball-cooperatiu)
 
-[3. Sistemes Operatius: Definició i característiques, entorn client i entorn servidor. ] 
+3. Sistemes Operatius: Definició i característiques, entorn client i entorn servidor. 
 
 4. Sistemes Windows, Unix i Linux.
 5. Entorn corporatiu: Gestió d'usuaris i recursos compartits en entorn Windows i Unix. Active directory.
