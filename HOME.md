@@ -6,9 +6,9 @@ Proposta per a respondre el temari sobre la convocatòria de Tècnic Auxiliar C1
 [1. Correu electrònic: Definició i principis de funcionament d'un servei de correu electrònic, protocols de
 comunicació, principis de seguretat, administració de servidors MSExchange i clients MSOutlook.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Correu-Electr%C3%B2nic) 
 
-[2. Treball cooperatiu: Implementació i gestió de serveis Google docs.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Google-docs,-treball-cooperatiu)
+[2. Treball cooperatiu: Implementació i gestió de serveis Google docs. ](https://github.com/foranaltic/Opos_C1_AJS/wiki/Google-docs,-treball-cooperatiu)
 
-[3. Sistemes Operatius: Definició i característiques, entorn client i entorn servidor.] (https://github.com/foranaltic/Opos_C1_AJS/wiki/Sistemes-Operatius)
+[3. Sistemes Operatius: Definició i característiques, entorn client i entorn servidor. ] (https://github.com/foranaltic/Opos_C1_AJS/wiki/Sistemes-Operatius)
 4. Sistemes Windows, Unix i Linux.
 5. Entorn corporatiu: Gestió d'usuaris i recursos compartits en entorn Windows i Unix. Active directory.
 6. Arquitectura d'ordinadors: Principis fonamentals, elements principals d'un ordinador.
