@@ -11,6 +11,7 @@ comunicació, principis de seguretat, administració de servidors MSExchange i c
 [3. Sistemes Operatius: Definició i característiques, entorn client i entorn servidor.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Sistemes-Operatius)
 
 4. Sistemes Windows, Unix i Linux. 
+
 [5. Entorn corporatiu: Gestió d'usuaris i recursos compartits en entorn Windows i Unix. Active directory.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Entorn-corporatiu)
 
 6. Arquitectura d'ordinadors: Principis fonamentals, elements principals d'un ordinador.
