@@ -14,7 +14,8 @@ comunicació, principis de seguretat, administració de servidors MSExchange i c
 
 [5. Entorn corporatiu: Gestió d'usuaris i recursos compartits en entorn Windows i Unix. Active directory.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Entorn-corporatiu)
 
-6. Arquitectura d'ordinadors: Principis fonamentals, elements principals d'un ordinador.
+[6. Arquitectura d'ordinadors: Principis fonamentals, elements principals d'un ordinador.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Arquitectura-d%E2%80%99ordinadors)
+
 7. Tipus de connexions. Equips perifèrics. Manteniment d'ordinadors.
 8. Windows Server Update Services (WSUS): Definició i principis de funcionament. Implementació i gestió del
 servei corporatiu.
