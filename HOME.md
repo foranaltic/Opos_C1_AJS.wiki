@@ -17,8 +17,7 @@ comunicació, principis de seguretat, administració de servidors MSExchange i c
 [6. Arquitectura d'ordinadors: Principis fonamentals, elements principals d'un ordinador.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Arquitectura-d%E2%80%99ordinadors)
 
 7. Tipus de connexions. Equips perifèrics. Manteniment d'ordinadors.
-8. Windows Server Update Services (WSUS): Definició i principis de funcionament. Implementació i gestió del
-servei corporatiu.
+[8. Windows Server Update Services (WSUS): Definició i principis de funcionament. Implementació i gestió del servei corporatiu.](https://github.com/foranaltic/Opos_C1_AJS/wiki/WSUS)
 9. Sistemes d'emmagatzemament: Cabines de discos, serveis de fitxers i directoris. Implementació i
 manteniment. Sistemes basats en núvol (“Cloud computing”).
 10. Comunicacions sense fils (Wifi i Wimax): Descripció, característiques, protocols de comunicació.
