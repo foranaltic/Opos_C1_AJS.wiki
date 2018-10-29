@@ -20,8 +20,9 @@ comunicació, principis de seguretat, administració de servidors MSExchange i c
 
 [8. Windows Server Update Services (WSUS): Definició i principis de funcionament. Implementació i gestió del servei corporatiu.](https://github.com/foranaltic/Opos_C1_AJS/wiki/WSUS)
 
-9. Sistemes d'emmagatzemament: Cabines de discos, serveis de fitxers i directoris. Implementació i
-manteniment. Sistemes basats en núvol (“Cloud computing”).
+[9. Sistemes d'emmagatzemament: Cabines de discos, serveis de fitxers i directoris. Implementació i manteniment. Sistemes basats en núvol (“Cloud computing”).](https://github.com/foranaltic/Opos_C1_AJS/wiki/Sistemes-d%E2%80%99emmagatzematge#9-sistemes-demmagatzemament-cabines-de-discos-serveis-de-fitxers-i-directoris-implementaci%C3%B3-i-manteniment-sistemes-basats-en-n%C3%BAvol-cloud-computing)
+
+
 10. Comunicacions sense fils (Wifi i Wimax): Descripció, característiques, protocols de comunicació.
 11. Elements físics. Manteniment i gestió d'un servei Wifi corporatiu.
 12. Programari lliure: Definició i descripció, avantatges i inconvenients.
