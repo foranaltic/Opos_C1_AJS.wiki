@@ -27,9 +27,6 @@ comunicació, principis de seguretat, administració de servidors MSExchange i c
 
 11. Elements físics. Manteniment i gestió d'un servei Wifi corporatiu.
 12. Programari lliure: Definició i descripció, avantatges i inconvenients.
-ISSN 1988-298X http://www.gencat.cat/dogc DL B 38014-2007
-7/9 Diari Oficial de la Generalitat de Catalunya Núm. 7688 - 20.8.2018
-CVE-DOGC-A-18222012-2018
 
 [13. Programari lliure a l'administració pública.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Programari-Lliure#programari-lliure-a-ladministraci%C3%B3-p%C3%BAblica)
 
