@@ -26,10 +26,10 @@ comunicació, principis de seguretat, administració de servidors MSExchange i c
 [10. Comunicacions sense fils (Wifi i Wimax): Descripció, característiques, protocols de comunicació.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Comunicacions-sense-fils)
 
 11. Elements físics. Manteniment i gestió d'un servei Wifi corporatiu.
-12. Programari lliure: Definició i descripció, avantatges i inconvenients.
 
-[13. Programari lliure a l'administració pública.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Programari-Lliure#programari-lliure-a-ladministraci%C3%B3-p%C3%BAblica)
+[12. Programari lliure: Definició i descripció, avantatges i inconvenients.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Programari-Lliure#programari-lliure-a-ladministraci%C3%B3-p%C3%BAblica)
 
+13. Programari lliure a l'administració pública
 14. Internet: Definició, implementació i manteniment d'un servei d'accés a Internet corporatiu. Elements físics i
 sistemes de gestió.
 15. Protocols i sistemes de seguretat respecte a l'accés a través d'Internet (http, https, etc.)
