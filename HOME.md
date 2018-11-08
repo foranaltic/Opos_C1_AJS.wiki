@@ -37,7 +37,7 @@ sistemes de gestió.
 
 [16. Intranet i portals corporatius: Definició i principis de funcionament. Sistemes de gestió i aplicacions dins l'organització.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Intranet#16-intranet-i-portals-corporatius-definici%C3%B3-i-principis-de-funcionament-sistemes-de-gesti%C3%B3-i-aplicacions-dins-lorganitzaci%C3%B3)
 
-[17. Seguretat sobre xarxes de comunicacions: Sistemes firewall i xarxes privades virtuals (VPN)](https://github.com/foranaltic/Opos_C1_AJS/wiki/Seguretat-sobre-xarxes#17-seguretat-sobre-xarxes-de-comunicacions-sistemes-firewall-i-xarxes-privades-virtuals-vpn)
+[17. Seguretat sobre xarxes de comunicacions: Sistemes firewall i xarxes privades virtuals (VPN).](https://github.com/foranaltic/Opos_C1_AJS/wiki/Seguretat-sobre-xarxes#17-seguretat-sobre-xarxes-de-comunicacions-sistemes-firewall-i-xarxes-privades-virtuals-vpn)
 
 18. Plataformes corporatives antivirus: Definició i principis de funcionament, manteniment i gestió dels servei.
 19. Seguretat de la informació: Sistemes de còpies de seguretat i recuperació davant desastres.
