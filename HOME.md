@@ -39,7 +39,8 @@ sistemes de gestió.
 
 [17. Seguretat sobre xarxes de comunicacions: Sistemes firewall i xarxes privades virtuals (VPN).](https://github.com/foranaltic/Opos_C1_AJS/wiki/Seguretat-sobre-xarxes#17-seguretat-sobre-xarxes-de-comunicacions-sistemes-firewall-i-xarxes-privades-virtuals-vpn)
 
-18. Plataformes corporatives antivirus: Definició i principis de funcionament, manteniment i gestió dels servei.
+[18. Plataformes corporatives antivirus: Definició i principis de funcionament, manteniment i gestió dels servei.](18. Plataformes corporatives antivirus: Definició i principis de funcionament, manteniment i gestió dels servei.)
+
 19. Seguretat de la informació: Sistemes de còpies de seguretat i recuperació davant desastres.
 20. Virtualització: Definició i principis de funcionament. Implementació, manteniment i gestió d'un servei
 corporatiu sobre entorns VMWare.
