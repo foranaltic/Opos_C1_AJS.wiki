@@ -30,8 +30,8 @@ comunicació, principis de seguretat, administració de servidors MSExchange i c
 [12. Programari lliure: Definició i descripció, avantatges i inconvenients.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Programari-Lliure#programari-lliure-a-ladministraci%C3%B3-p%C3%BAblica)
 
 13. Programari lliure a l'administració pública
-14. Internet: Definició, implementació i manteniment d'un servei d'accés a Internet corporatiu. Elements físics i
-sistemes de gestió.
+
+[14. Internet: Definició, implementació i manteniment d'un servei d'accés a Internet corporatiu. Elements físics i sistemes de gestió.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Internet)
 
 [15. Protocols i sistemes de seguretat respecte a l'accés a través d'Internet (http, https, etc.)](https://github.com/foranaltic/Opos_C1_AJS/wiki/Internet#14-internet-definici%C3%B3-implementaci%C3%B3-i-manteniment-dun-servei-dacc%C3%A9s-a-internet-corporatiu-elements-f%C3%ADsics-i-sistemes-de-gesti%C3%B3)
 
