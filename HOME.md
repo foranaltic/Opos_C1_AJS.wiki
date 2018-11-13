@@ -41,7 +41,9 @@ comunicació, principis de seguretat, administració de servidors MSExchange i c
 
 [18. Plataformes corporatives antivirus: Definició i principis de funcionament, manteniment i gestió dels servei.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Plataformes-corporatives,-antivirus#18-plataformes-corporatives-antivirus-definici%C3%B3-i-principis-de-funcionament-manteniment-i-gesti%C3%B3-dels-servei)
 
-19. Seguretat de la informació: Sistemes de còpies de seguretat i recuperació davant desastres.
+[19. Seguretat de la informació: Sistemes de còpies de seguretat i recuperació davant desastres.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Seguretat-de-la-Informaci%C3%B3)
+
+
 20. Virtualització: Definició i principis de funcionament. Implementació, manteniment i gestió d'un servei
 corporatiu sobre entorns VMWare.
 
