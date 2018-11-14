@@ -43,8 +43,6 @@ comunicació, principis de seguretat, administració de servidors MSExchange i c
 
 [19. Seguretat de la informació: Sistemes de còpies de seguretat i recuperació davant desastres.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Seguretat-de-la-Informaci%C3%B3)
 
-
-20. Virtualització: Definició i principis de funcionament. Implementació, manteniment i gestió d'un servei
-corporatiu sobre entorns VMWare.
+[ 20. Virtualització: Definició i principis de funcionament. Implementació, manteniment i gestió d'un servei corporatiu sobre entorns VMWare.](https://github.com/foranaltic/Opos_C1_AJS/wiki/Virtualitzaci%C3%B3#20-virtualitzaci%C3%B3-definici%C3%B3-i-principis-de-funcionament-implementaci%C3%B3-manteniment-i-gesti%C3%B3-dun-servei-corporatiu-sobre-entorns-vmware)
 
 Espero que us sigui d'ajut!
